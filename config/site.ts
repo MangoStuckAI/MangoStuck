@@ -29,7 +29,7 @@ export const siteConfig = {
   },
   calendlyUrl:
     process.env.NEXT_PUBLIC_CALENDLY_URL ??
-    "https://calendly.com/mangostackai/discovery",
+    "https://calendly.com/harshitech99/discovery",
   ogImage: "/assets/images/og-default.png",
   locale: "en_US",
 } as const;
