@@ -85,7 +85,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           Skip to content
         </a>
         <Navbar />
-        <main id="main" className="pt-16 md:pt-20">
+        <main id="main" className="pt-[90px] md:pt-[100px]">
           {children}
         </main>
         <Footer />

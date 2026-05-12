@@ -43,8 +43,8 @@ export function Navbar() {
           : "border-b border-transparent bg-transparent"
       )}
     >
-      <div className="container-default flex h-16 items-center justify-between gap-6 md:h-20">
-        <Logo />
+      <div className="container-default flex h-[90px] items-center justify-between gap-6 md:h-[100px]">
+        <Logo priority />
 
         <nav className="hidden items-center gap-1 md:flex">
           {mainNav.map((item) => {
